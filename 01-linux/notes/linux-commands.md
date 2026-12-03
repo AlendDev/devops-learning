@@ -1,13 +1,10 @@
-Linux commands are textual instructions that tell the operative system (OS) what to do. Can be written directly in the terminal. Linux commands are case sensitive meaning that a command such as ls can’t we writen in capital letters because it is case sensitive. Will understand it as a different word or command. Linux commands have various options and commands that can modify their behavior. ls on its own is a command but we can pass various options and arguments to modify its behavior. Every command has an instruct	ion manual. 
+Linux commands are textual instructions that tell the operative system (OS) what to do. Can be written directly in the terminal. Linux commands are case sensitive meaning that a command such as ls can’t we writen in capital letters because it is case sensitive. It will understand it as a different word or command. Linux commands have various options and commands that can modify their behavior. ls on its own is a command but we can pass various options and arguments to modify its behavior. Every command has an instruction manual. 
 
-The anatomy of a command
+# The anatomy of a command
 A command has three attributes.  Command, options and arguments. For example ls -a. ls is the command on its own, it will list the content of the current directory. By adding -a which is the option, it will list all the contents of the current directory including hidden files and directories cause hidden files and directory aren’t automatically shown. So by doing this you are giving it command option to show those files and directories.  The argument “.” means it will show the content of the current working directory, ls by default already showcases the content of the current directory. However we can tell it to show content of another directory by passing a argument for that.
 
 
-
-
-
-Commands
+# Commands
 ls - list the content of the current working directory (the directory your currently is in). Command is used to view content of a directory.
 
 Pwd - the pwd command prints out the current working directory. pwd stands for print working directory. pwd command to find out the path of the current working directory. 
